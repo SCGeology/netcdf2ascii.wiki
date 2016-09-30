@@ -14,21 +14,6 @@
     </p>
     <br />
 </div>
-<h2 class="gp" xmlns="" xmlns:esri="http://www.esri.com/metadata/" xmlns:msxsl="urn:schemas-microsoft-com:xslt">Usage</h2>
-<div class="gpItemInfo" xmlns="" xmlns:esri="http://www.esri.com/metadata/" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
-    <p>
-        <DIV STYLE="text-align:Left;">
-            <DIV>
-                <DIV>
-                    <P>
-                        <SPAN>Used for processing metdata files for SC groundwater recharge modeling project.</SPAN>
-                    </P>
-                </DIV>
-            </DIV>
-        </DIV>
-    </p>
-    <br />
-</div>
 <h2 class="gp" xmlns="" xmlns:esri="http://www.esri.com/metadata/" xmlns:msxsl="urn:schemas-microsoft-com:xslt">Syntax</h2>
 <div xmlns="" xmlns:esri="http://www.esri.com/metadata/" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
     <p style="margin-top: -1.2em">SplitBandRasters (Folder_of_MetData_Files, Root_Folder__where_to_save_results_, Variables_to_Run, Clipping_Polygon, Snap_Raster, Julian_Days)
